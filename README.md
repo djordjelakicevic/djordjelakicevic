@@ -29,4 +29,4 @@ I care about understanding systems end-to-end - from bare metal and networking u
 ### Get in touch
 
 [![Email](https://img.shields.io/badge/Email-contact@djordjelakicevic.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:contact@djordjelakicevic.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Djordje_Lakicevic-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/djordje-lakicevic-813756227/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Djordje_Lakicevic-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/djordje-lakicevic)
